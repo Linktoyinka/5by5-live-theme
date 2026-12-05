@@ -1,5 +1,9 @@
 # 5by5.live refresh
 
+**Live demo:** https://plentiful-beige-duck-00.hostingersite.com (noindex)
+
+**Result:** the live 5by5.live (Joomla) scores 70 on mobile PageSpeed, with the main content at 19.5 s. This WordPress theme scores 98 to 100 on every page, with accessibility and best practices at 100.
+
 Concept UI refresh of https://5by5.live, the live production site of 5by5 (Objectified Software Inc., Saskatoon). Real 5by5 content, credits, logo and photos; new design. Delivered two ways:
 
 - `static/` - the full site as fast static HTML, CSS and a little JS (the design reference).
